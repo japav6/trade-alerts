@@ -7,184 +7,184 @@
  "hyperliquid": {
   "traders": [
    {
-    "address": "0x484bc1608211d0604bf70bae72792a56884562f8",
+    "address": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
     "name": null,
     "rank": 1,
-    "accountValue": 31449322.264754,
-    "monthPnl": 15232371.333411,
-    "monthRoi": 2.4340722212,
-    "allTimePnl": 17469789.68249
+    "accountValue": 20124871.780575,
+    "monthPnl": 23270266.677818,
+    "monthRoi": 0.6615675046,
+    "allTimePnl": 49649633.134223
    },
    {
-    "address": "0xf818fa41af44a1b42ba7433f4ec472be40a2c268",
+    "address": "0x484bc1608211d0604bf70bae72792a56884562f8",
     "name": null,
     "rank": 2,
-    "accountValue": 45499546.06446301,
-    "monthPnl": 9250654.3721,
-    "monthRoi": 0.2551982679,
-    "allTimePnl": 19002796.864462998
+    "accountValue": 30945612.143613003,
+    "monthPnl": 13497008.728332002,
+    "monthRoi": 2.2328155908,
+    "allTimePnl": 16950427.623613004
+   },
+   {
+    "address": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
+    "name": null,
+    "rank": 3,
+    "accountValue": 34888737.480284,
+    "monthPnl": 11730336.475653,
+    "monthRoi": 0.9623451247,
+    "allTimePnl": 25362888.880284
+   },
+   {
+    "address": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+    "name": null,
+    "rank": 4,
+    "accountValue": 68886245.643863,
+    "monthPnl": 10816246.004824,
+    "monthRoi": 0.1364349043,
+    "allTimePnl": 57086380.173863
    },
    {
     "address": "0x856c35038594767646266bc7fd68dc26480e910d",
     "name": null,
-    "rank": 3,
-    "accountValue": 54199827.22890899,
-    "monthPnl": 8738795.825215995,
-    "monthRoi": 0.1640236873,
-    "allTimePnl": 53494857.748909004
+    "rank": 5,
+    "accountValue": 54428050.109326005,
+    "monthPnl": 8500669.870857,
+    "monthRoi": 0.1600798372,
+    "allTimePnl": 53723080.629326
    },
    {
-    "address": "0x64a4fbb71858f681f3fa10a42b34180a9a48088d",
+    "address": "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
     "name": null,
-    "rank": 4,
-    "accountValue": 13690178.601053,
-    "monthPnl": 7175708.231954,
-    "monthRoi": 0.5194775553,
-    "allTimePnl": 9246691.051053
+    "rank": 6,
+    "accountValue": 4527476.459891,
+    "monthPnl": 8377431.167174,
+    "monthRoi": 1.0116131407,
+    "allTimePnl": 14671973.029891
+   },
+   {
+    "address": "0xf818fa41af44a1b42ba7433f4ec472be40a2c268",
+    "name": null,
+    "rank": 7,
+    "accountValue": 45334028.057307005,
+    "monthPnl": 7758962.994031,
+    "monthRoi": 0.2064923369,
+    "allTimePnl": 18837278.857307
    },
    {
     "address": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
     "name": null,
-    "rank": 5,
-    "accountValue": 21616603.357264,
-    "monthPnl": 7116604.557264,
-    "monthRoi": 0.4908003549,
-    "allTimePnl": 7116604.557264
+    "rank": 8,
+    "accountValue": 21894340.97801,
+    "monthPnl": 7394342.17801,
+    "monthRoi": 0.5099546752,
+    "allTimePnl": 7394342.17801
+   },
+   {
+    "address": "0x64a4fbb71858f681f3fa10a42b34180a9a48088d",
+    "name": null,
+    "rank": 9,
+    "accountValue": 13703621.658312999,
+    "monthPnl": 6917653.768006,
+    "monthRoi": 0.4922869849,
+    "allTimePnl": 9260134.108313
+   },
+   {
+    "address": "0x024294c53a69c1e6b39810b3fac87385752fffa1",
+    "name": null,
+    "rank": 10,
+    "accountValue": 24454591.931504,
+    "monthPnl": 6690196.57028,
+    "monthRoi": 0.3342253241,
+    "allTimePnl": 27958074.507272
    },
    {
     "address": "0x88560b720239179d7f3f9e49ca934a4861593d7f",
     "name": null,
-    "rank": 6,
-    "accountValue": 32234607.953017,
-    "monthPnl": 7009379.868566,
-    "monthRoi": 1.5739931701,
-    "allTimePnl": 5496280.734521
-   },
-   {
-    "address": "0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
-    "name": null,
-    "rank": 7,
-    "accountValue": 20274039.280625,
-    "monthPnl": 6001359.709471,
-    "monthRoi": 0.4204758912,
-    "allTimePnl": 6313886.850625
-   },
-   {
-    "address": "0x519c721de735f7c9e6146d167852e60d60496a47",
-    "name": null,
-    "rank": 8,
-    "accountValue": 25943795.346524,
-    "monthPnl": 5658921.011371,
-    "monthRoi": 0.6444267062,
-    "allTimePnl": 18739749.056524
-   },
-   {
-    "address": "0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
-    "name": null,
-    "rank": 9,
-    "accountValue": 8705014.841412,
-    "monthPnl": 5250062.831652,
-    "monthRoi": 2.9703280523,
-    "allTimePnl": 3943747.294689
-   },
-   {
-    "address": "0xd1dd6d99c5fb5d31ff52eacce5046c7158859e85",
-    "name": null,
-    "rank": 10,
-    "accountValue": 10444647.439909,
-    "monthPnl": 5027411.076977,
-    "monthRoi": 0.6223724535,
-    "allTimePnl": 10664420.426269999
-   },
-   {
-    "address": "0x8f3c142fb2126d855ad1ef6c13376c7a687d33a6",
-    "name": null,
     "rank": 11,
-    "accountValue": 16245165.254376,
-    "monthPnl": 4965776.2748610005,
-    "monthRoi": 3.3662384781,
-    "allTimePnl": 5056975.754356001
+    "accountValue": 32241594.050012,
+    "monthPnl": 5919963.607432,
+    "monthRoi": 1.4221965802,
+    "allTimePnl": 4191574.867722
    },
    {
     "address": "0xaeaab54bbf65bfd6efed7d2eb68372298e3c2416",
     "name": null,
     "rank": 12,
-    "accountValue": 17065831.129786,
-    "monthPnl": 4462229.299705,
-    "monthRoi": 0.1971158135,
-    "allTimePnl": 12555159.719786
+    "accountValue": 16851135.706116,
+    "monthPnl": 5573890.263567,
+    "monthRoi": 0.2590549675,
+    "allTimePnl": 12545464.296116
    },
    {
-    "address": "0x8cfac7c6f03e00db2f298699df96933a9694b6ab",
+    "address": "0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
     "name": null,
     "rank": 13,
-    "accountValue": 4539440.669824,
-    "monthPnl": 4132691.7995,
-    "monthRoi": 10.1603030789,
-    "allTimePnl": 4867948.199824
+    "accountValue": 20274039.280625,
+    "monthPnl": 5530741.359805,
+    "monthRoi": 0.3751334251,
+    "allTimePnl": 6313886.850625
    },
    {
-    "address": "0x3a98be4692cae9eee26ecf73b4be7b8961ebf4b8",
+    "address": "0x0a776abbaae0e2161d0e131f57e605efbea4b99b",
     "name": null,
     "rank": 14,
-    "accountValue": 9047174.291541,
-    "monthPnl": 4083663.566585,
-    "monthRoi": 0.8227369281,
-    "allTimePnl": 8959567.151541
+    "accountValue": 4614402.747443001,
+    "monthPnl": 5004780.020939,
+    "monthRoi": 2.693249897,
+    "allTimePnl": 4921136.487443
    },
    {
-    "address": "0xb4eac34db4f9d1270d078495d367cb2e587cf6e8",
+    "address": "0x8f3c142fb2126d855ad1ef6c13376c7a687d33a6",
     "name": null,
     "rank": 15,
-    "accountValue": 5506842.571096,
-    "monthPnl": 3789893.374118,
-    "monthRoi": 2.2073415922,
-    "allTimePnl": 5169909.371096
+    "accountValue": 16246925.33263,
+    "monthPnl": 4744043.456506,
+    "monthRoi": 3.2358228001,
+    "allTimePnl": 5009230.628557
    },
    {
-    "address": "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7",
+    "address": "0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
     "name": null,
     "rank": 16,
-    "accountValue": 4556280.715142,
-    "monthPnl": 3372535.328641,
-    "monthRoi": 6.2981145065,
-    "allTimePnl": 5267287.695142
+    "accountValue": 8475870.961146,
+    "monthPnl": 4647755.149558,
+    "monthRoi": 2.6279167529,
+    "allTimePnl": 3594721.641518
    },
    {
-    "address": "0x49e96e255ba418d08e66c35b588e2f2f3766e1d0",
-    "name": "2 freres 2 fauves",
+    "address": "0xbfc79c444c41a74516bf31237ebf586a231480b4",
+    "name": null,
     "rank": 17,
-    "accountValue": 28195733.980896004,
-    "monthPnl": 3317365.455992,
-    "monthRoi": 0.0772689651,
-    "allTimePnl": 22943992.270896003
+    "accountValue": 4907968.202022,
+    "monthPnl": 4597310.642788,
+    "monthRoi": 2.066494734,
+    "allTimePnl": 20194559.432022
    },
    {
-    "address": "0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5",
+    "address": "0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11",
     "name": null,
     "rank": 18,
-    "accountValue": 10923926.200953,
-    "monthPnl": 3260942.886628,
-    "monthRoi": 1.7900895917,
-    "allTimePnl": 1942646.022662
+    "accountValue": 12747164.942736,
+    "monthPnl": 4434362.33124,
+    "monthRoi": 0.8521960916,
+    "allTimePnl": 8578604.742736
    },
    {
-    "address": "0xceec48581b3145a575508719f45da07dc57fa7ce",
+    "address": "0xd1dd6d99c5fb5d31ff52eacce5046c7158859e85",
     "name": null,
     "rank": 19,
-    "accountValue": 13220883.573559,
-    "monthPnl": 3242859.47,
-    "monthRoi": 1.5776308915,
-    "allTimePnl": 15319846.613559
+    "accountValue": 10426849.148836,
+    "monthPnl": 4410095.929316,
+    "monthRoi": 0.5083629383,
+    "allTimePnl": 10645439.968835998
    },
    {
-    "address": "0x9321d8117e73b0c79035f0e87debcfd8dbb1d75a",
+    "address": "0xdfd526409007db0d524a62dedaaba7706736d88e",
     "name": null,
     "rank": 20,
-    "accountValue": 8530479.562781,
-    "monthPnl": 3195903.01396,
-    "monthRoi": 1.5378694545,
-    "allTimePnl": 6191957.622781
+    "accountValue": 20773581.698310997,
+    "monthPnl": 4233360.618356,
+    "monthRoi": 0.418296829,
+    "allTimePnl": 2301014.528311
    }
   ],
   "snapshots": {
@@ -253,14 +253,6 @@
     }
    },
    "0xc8b527864ef2ad6dc49de7e99943a3a76ad48891": {},
-   "0x519c721de735f7c9e6146d167852e60d60496a47": {
-    "BTC": {
-     "size": -125,
-     "entry": 44934.9,
-     "value": 5999950,
-     "lev": 20
-    }
-   },
    "0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d": {
     "BTC": {
      "size": -118.55682,
@@ -310,67 +302,240 @@
      "lev": 25
     }
    },
-   "0x8cfac7c6f03e00db2f298699df96933a9694b6ab": {},
-   "0x3a98be4692cae9eee26ecf73b4be7b8961ebf4b8": {},
-   "0xb4eac34db4f9d1270d078495d367cb2e587cf6e8": {},
-   "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7": {},
-   "0x49e96e255ba418d08e66c35b588e2f2f3766e1d0": {},
-   "0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5": {
+   "0xb695651daa495f59dd2725c6fe98322d8b51a92d": {
+    "BTC": {
+     "size": -237.73289,
+     "entry": 70691.2,
+     "value": 11396201.54793,
+     "lev": 20
+    },
+    "HYPE": {
+     "size": -29965.39,
+     "entry": 83.0323,
+     "value": 1847635.98201,
+     "lev": 10
+    }
+   },
+   "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0": {
+    "BTC": {
+     "size": -20.00538,
+     "entry": 78955.4,
+     "value": 958997.90106,
+     "lev": 20
+    },
     "ETH": {
-     "size": 8003.1332,
-     "entry": 1519.57,
-     "value": 11741396.71772,
+     "size": -3999.6902,
+     "entry": 2480.32,
+     "value": 5909422.279794,
      "lev": 20
     },
-    "HYPE": {
-     "size": -340660.54,
-     "entry": 60.6683,
-     "value": 20316653.94506,
-     "lev": 10
-    }
-   },
-   "0xceec48581b3145a575508719f45da07dc57fa7ce": {
-    "HYPE": {
-     "size": -310000,
-     "entry": 76.3646,
-     "value": 18488090,
-     "lev": 10
-    }
-   },
-   "0x9321d8117e73b0c79035f0e87debcfd8dbb1d75a": {
     "SOL": {
-     "size": -75000,
-     "entry": 59.0909,
-     "value": 4311000,
+     "size": -270000.19,
+     "entry": 96.1897,
+     "value": 15593590.97326,
      "lev": 20
     },
-    "LIT": {
-     "size": 1000000,
-     "entry": 1.966532,
-     "value": 2104300,
-     "lev": 5
+    "GRASS": {
+     "size": -2501604.8,
+     "entry": 0.71893,
+     "value": 781901.596288,
+     "lev": 3
     },
     "HYPE": {
-     "size": 50000,
-     "entry": 59.9286,
-     "value": 3012850,
+     "size": -76122.03,
+     "entry": 69.8264,
+     "value": 4693608.24777,
      "lev": 10
+    },
+    "VVV": {
+     "size": -12778.35,
+     "entry": 26.4684,
+     "value": 300254.167785,
+     "lev": 3
+    },
+    "PUMP": {
+     "size": -500000000,
+     "entry": 0.004839,
+     "value": 1210000,
+     "lev": 10
+    }
+   },
+   "0xfc667adba8d4837586078f4fdcdc29804337ca06": {
+    "BTC": {
+     "size": -108.19726,
+     "entry": 47691.3,
+     "value": 5186652.05262,
+     "lev": 20
+    },
+    "ETH": {
+     "size": -3271.5793,
+     "entry": 1457.77,
+     "value": 4833660.268371,
+     "lev": 20
+    },
+    "SOL": {
+     "size": 11736.6,
+     "entry": 56.8466,
+     "value": 677835.5964,
+     "lev": 20
     },
     "XRP": {
-     "size": -5000000,
-     "entry": 0.781871,
-     "value": 3906390,
+     "size": 7704970,
+     "entry": 0.881277,
+     "value": 6082303.318,
+     "lev": 20
+    },
+    "NEAR": {
+     "size": 187321.9,
+     "entry": 2.53845,
+     "value": 470908.52441,
+     "lev": 10
+    },
+    "HYPE": {
+     "size": -19134.38,
+     "entry": 59.4646,
+     "value": 1179806.73642,
+     "lev": 5
+    },
+    "PAXG": {
+     "size": 72.931,
+     "entry": 4091.681,
+     "value": 270121.8378,
+     "lev": 8
+    },
+    "ZEC": {
+     "size": 2612.45,
+     "entry": 732.2801,
+     "value": 1899590.7685,
+     "lev": 10
+    }
+   },
+   "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352": {
+    "BTC": {
+     "size": -28.5562,
+     "entry": 74292.2,
+     "value": 1368898.5594,
      "lev": 20
     },
     "ETH": {
-     "size": 2500,
-     "entry": 1484.34,
-     "value": 3711500,
-     "lev": 25
+     "size": -6238.9224,
+     "entry": 2412.16,
+     "value": 9217820.678328,
+     "lev": 20
+    },
+    "NEAR": {
+     "size": -652132.5,
+     "entry": 2.83124,
+     "value": 1639395.89175,
+     "lev": 10
+    },
+    "HYPE": {
+     "size": -32258.5,
+     "entry": 74.5969,
+     "value": 1989026.8515,
+     "lev": 10
+    },
+    "VVV": {
+     "size": -40073.46,
+     "entry": 24.9053,
+     "value": 941610.096966,
+     "lev": 3
+    },
+    "ZEC": {
+     "size": -1809.97,
+     "entry": 1326.0186,
+     "value": 1316083.4861,
+     "lev": 10
+    },
+    "MON": {
+     "size": -47786705,
+     "entry": 0.029012,
+     "value": 328055.729825,
+     "lev": 5
+    },
+    "GRAM": {
+     "size": -550487,
+     "entry": 1.428267,
+     "value": 428064.19607,
+     "lev": 5
     }
-   }
+   },
+   "0x024294c53a69c1e6b39810b3fac87385752fffa1": {
+    "BTC": {
+     "size": -3.115,
+     "entry": 48079.4,
+     "value": 149323.755,
+     "lev": 10
+    }
+   },
+   "0x0a776abbaae0e2161d0e131f57e605efbea4b99b": {},
+   "0xbfc79c444c41a74516bf31237ebf586a231480b4": {
+    "BTC": {
+     "size": -58.57797,
+     "entry": 75642.5,
+     "value": 2808052.14789,
+     "lev": 40
+    },
+    "SOL": {
+     "size": -20000,
+     "entry": 85.9767,
+     "value": 1155080,
+     "lev": 20
+    },
+    "XRP": {
+     "size": -800000,
+     "entry": 1.479318,
+     "value": 631520,
+     "lev": 20
+    },
+    "NEAR": {
+     "size": -531000,
+     "entry": 2.00602,
+     "value": 1334880.9,
+     "lev": 10
+    },
+    "VVV": {
+     "size": -22000,
+     "entry": 21.2498,
+     "value": 516953.8,
+     "lev": 3
+    },
+    "PUMP": {
+     "size": -126000000,
+     "entry": 0.00318,
+     "value": 304920,
+     "lev": 10
+    },
+    "ZEC": {
+     "size": -1075,
+     "entry": 558.0869,
+     "value": 781761.5,
+     "lev": 10
+    }
+   },
+   "0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11": {
+    "ETH": {
+     "size": -6803.6279,
+     "entry": 1862.69,
+     "value": 10052360.22225,
+     "lev": 7
+    },
+    "NEAR": {
+     "size": -621598.4,
+     "entry": 5.07107,
+     "value": 1562636.21776,
+     "lev": 10
+    },
+    "HYPE": {
+     "size": -1999,
+     "entry": 74.2051,
+     "value": 123256.341,
+     "lev": 5
+    }
+   },
+   "0xdfd526409007db0d524a62dedaaba7706736d88e": {}
   },
-  "refreshedAt": 1797112857191
+  "refreshedAt": 1797199261306
  },
  "congress": {
   "lastRun": 1797196845863,
@@ -890,7 +1055,7 @@
   ]
  },
  "sec": {
-  "lastRun": 1797198645836,
+  "lastRun": 1797199270884,
   "seen": [
    "0001493152-26-055481",
    "0001213900-26-127014",
