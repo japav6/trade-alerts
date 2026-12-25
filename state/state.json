@@ -10,181 +10,181 @@
     "address": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
     "name": null,
     "rank": 1,
-    "accountValue": 575761174.920515,
-    "monthPnl": 46190525.830598,
-    "monthRoi": 0.0798417543,
-    "allTimePnl": 277593109.390515
+    "accountValue": 579016222.309646,
+    "monthPnl": 81004439.850464,
+    "monthRoi": 0.1481678787,
+    "allTimePnl": 280588242.679646
    },
    {
     "address": "0x488d2a9b70cc18ef66057a48ab3d59da1c59fe08",
     "name": null,
     "rank": 2,
-    "accountValue": 215430216.021928,
-    "monthPnl": 18989407.4974,
-    "monthRoi": 0.0966673251,
-    "allTimePnl": 111831070.301928
-   },
-   {
-    "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
-    "name": null,
-    "rank": 3,
-    "accountValue": 37268117.107266,
-    "monthPnl": 14326012.387927,
-    "monthRoi": 0.3830984787,
-    "allTimePnl": 37158409.31195
+    "accountValue": 213149645.430558,
+    "monthPnl": 28722658.871653,
+    "monthRoi": 0.1557399999,
+    "allTimePnl": 109550499.710558
    },
    {
     "address": "0x4eb8d907136189a34c9b087950211b6a566f7819",
     "name": null,
-    "rank": 4,
-    "accountValue": 170020009.703898,
-    "monthPnl": 13348235.482856,
-    "monthRoi": 0.0851987255,
-    "allTimePnl": 77701436.953898
+    "rank": 3,
+    "accountValue": 170905738.403225,
+    "monthPnl": 23839429.851987,
+    "monthRoi": 0.1620998724,
+    "allTimePnl": 78587165.653225
    },
    {
     "address": "0x05cafe987297448f21a3c7ae0ae815fddecac655",
     "name": null,
-    "rank": 5,
-    "accountValue": 164713732.971741,
-    "monthPnl": 12923092.560549,
-    "monthRoi": 0.0851376114,
-    "allTimePnl": 74222411.711741
-   },
-   {
-    "address": "0x024294c53a69c1e6b39810b3fac87385752fffa1",
-    "name": null,
-    "rank": 6,
-    "accountValue": 30316763.822907,
-    "monthPnl": 12806182.13796,
-    "monthRoi": 0.5688960051,
-    "allTimePnl": 33819521.630821
-   },
-   {
-    "address": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
-    "name": null,
-    "rank": 7,
-    "accountValue": 16385919.302486,
-    "monthPnl": 12785073.613445,
-    "monthRoi": 0.5752838321,
-    "allTimePnl": 53082205.951982
+    "rank": 4,
+    "accountValue": 165571467.725403,
+    "monthPnl": 23087470.899499,
+    "monthRoi": 0.1620355367,
+    "allTimePnl": 75080146.465403
    },
    {
     "address": "0x85530f0ff6496c72a619f37a60f3c1a59077737f",
     "name": null,
-    "rank": 8,
-    "accountValue": 132860759.592521,
-    "monthPnl": 11283856.001528,
-    "monthRoi": 0.092812497,
-    "allTimePnl": 60087998.942521
+    "rank": 5,
+    "accountValue": 131928453.917255,
+    "monthPnl": 17679322.964819,
+    "monthRoi": 0.15474361,
+    "allTimePnl": 59155693.267255
    },
    {
     "address": "0x1ab185be5ff61f7b678d6a871d439307cd0752e3",
     "name": null,
-    "rank": 9,
-    "accountValue": 124262183.631601,
-    "monthPnl": 10619035.385634,
-    "monthRoi": 0.0934419325,
-    "allTimePnl": 9896205.151601
+    "rank": 6,
+    "accountValue": 123957355.232401,
+    "monthPnl": 16263145.494902,
+    "monthRoi": 0.1510122553,
+    "allTimePnl": 9591376.752401
    },
    {
-    "address": "0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300",
+    "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+    "name": null,
+    "rank": 7,
+    "accountValue": 36870886.837565005,
+    "monthPnl": 13390596.17023,
+    "monthRoi": 0.3532364989,
+    "allTimePnl": 36738474.501320004
+   },
+   {
+    "address": "0x3258e4e06929b746854c989de764efd015db3943",
+    "name": null,
+    "rank": 8,
+    "accountValue": 91246767.502634,
+    "monthPnl": 12851656.745873,
+    "monthRoi": 0.1639344166,
+    "allTimePnl": 41378347.252634
+   },
+   {
+    "address": "0x493db0ed7514c975e9abcc110bd40c473b6763e3",
+    "name": null,
+    "rank": 9,
+    "accountValue": 91543162.013948,
+    "monthPnl": 12062595.572631,
+    "monthRoi": 0.1517678612,
+    "allTimePnl": 103486598.033948
+   },
+   {
+    "address": "0x082e843a431aef031264dc232693dd710aedca88",
     "name": null,
     "rank": 10,
-    "accountValue": 11544019.167452,
-    "monthPnl": 10176414.45339,
-    "monthRoi": 2.5648183275,
-    "allTimePnl": 8600562.247452
+    "accountValue": 20972509.774588,
+    "monthPnl": 11731247.524758,
+    "monthRoi": 0.6096922007,
+    "allTimePnl": 31934236.216861
    },
    {
     "address": "0x9a80d88c21be60e870d07d852390e92d09223cf2",
     "name": null,
     "rank": 11,
-    "accountValue": 28136840.244696,
-    "monthPnl": 9828600.644381,
-    "monthRoi": 0.5368402893,
-    "allTimePnl": 7826667.844696
-   },
-   {
-    "address": "0x659ddde484fd9dc313917d5de92a52b6a74a9d63",
-    "name": null,
-    "rank": 12,
-    "accountValue": 64626387.5079,
-    "monthPnl": 9013757.24576,
-    "monthRoi": 0.1615674723,
-    "allTimePnl": 66098628.2979
-   },
-   {
-    "address": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
-    "name": null,
-    "rank": 13,
-    "accountValue": 23446380.249624,
-    "monthPnl": 8946381.449624,
-    "monthRoi": 0.6169918752,
-    "allTimePnl": 8946381.449624
-   },
-   {
-    "address": "0x6910c590d8503a1f3ef5ea9b64a5d7c7f3b5feda",
-    "name": null,
-    "rank": 14,
-    "accountValue": 15892522.893004,
-    "monthPnl": 8766609.463291,
-    "monthRoi": 1.2302436589,
-    "allTimePnl": 11052525.333004
-   },
-   {
-    "address": "0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
-    "name": null,
-    "rank": 15,
-    "accountValue": 24483350.789225,
-    "monthPnl": 8566466.911489,
-    "monthRoi": 0.5381966192,
-    "allTimePnl": 10523198.359225
-   },
-   {
-    "address": "0x3258e4e06929b746854c989de764efd015db3943",
-    "name": null,
-    "rank": 16,
-    "accountValue": 90741877.303175,
-    "monthPnl": 7317273.939749,
-    "monthRoi": 0.0877112224,
-    "allTimePnl": 40873457.053175
-   },
-   {
-    "address": "0x493db0ed7514c975e9abcc110bd40c473b6763e3",
-    "name": null,
-    "rank": 17,
-    "accountValue": 90789009.316558,
-    "monthPnl": 6924113.682065,
-    "monthRoi": 0.0825627174,
-    "allTimePnl": 102732445.336558
+    "accountValue": 27939100.658352,
+    "monthPnl": 10905237.263189,
+    "monthRoi": 0.6402092708,
+    "allTimePnl": 7628928.258352
    },
    {
     "address": "0x7aa14144f5811aab1ba4a07f014a592f8c9d864c",
     "name": null,
-    "rank": 18,
-    "accountValue": 78492377.720219,
-    "monthPnl": 6918823.986214,
-    "monthRoi": 0.0966673251,
-    "allTimePnl": 40766778.670219
-   },
-   {
-    "address": "0x082e843a431aef031264dc232693dd710aedca88",
-    "name": null,
-    "rank": 19,
-    "accountValue": 23957259.122008,
-    "monthPnl": 6685560.05569,
-    "monthRoi": 0.2754467266,
-    "allTimePnl": 31918985.612479
+    "rank": 12,
+    "accountValue": 77661447.818272,
+    "monthPnl": 10465151.225825,
+    "monthRoi": 0.1557399999,
+    "allTimePnl": 39935848.768272
    },
    {
     "address": "0xfec495e7432264678175bea68c4d7678944f6635",
     "name": null,
+    "rank": 13,
+    "accountValue": 77957081.895726,
+    "monthPnl": 10446786.769356,
+    "monthRoi": 0.1547436098,
+    "allTimePnl": 34969620.155726
+   },
+   {
+    "address": "0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300",
+    "name": null,
+    "rank": 14,
+    "accountValue": 11078394.01718,
+    "monthPnl": 10204637.546719,
+    "monthRoi": 2.9375620203,
+    "allTimePnl": 8134937.09718
+   },
+   {
+    "address": "0x659ddde484fd9dc313917d5de92a52b6a74a9d63",
+    "name": null,
+    "rank": 15,
+    "accountValue": 64092892.6979,
+    "monthPnl": 10088568.93732,
+    "monthRoi": 0.1862620131,
+    "allTimePnl": 65565133.4879
+   },
+   {
+    "address": "0xe867fbdad3291530e41530301ecb77693850c78e",
+    "name": null,
+    "rank": 16,
+    "accountValue": 76457512.969243,
+    "monthPnl": 10071123.138933,
+    "monthRoi": 0.1517046365,
+    "allTimePnl": 52872105.379243
+   },
+   {
+    "address": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
+    "name": null,
+    "rank": 17,
+    "accountValue": 14154455.828508,
+    "monthPnl": 9742673.951006,
+    "monthRoi": 0.4139674436,
+    "allTimePnl": 52845375.218598
+   },
+   {
+    "address": "0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
+    "name": null,
+    "rank": 18,
+    "accountValue": 23865527.508094,
+    "monthPnl": 9387520.495245,
+    "monthRoi": 0.6483941918,
+    "allTimePnl": 9905375.078094
+   },
+   {
+    "address": "0x4e14fc11f58b64740e66e4b1aa188a4b007c0eab",
+    "name": null,
+    "rank": 19,
+    "accountValue": 69587420.192003,
+    "monthPnl": 9344791.063061,
+    "monthRoi": 0.1551192436,
+    "allTimePnl": 100277240.972003
+   },
+   {
+    "address": "0xf8e3128c778a828f079049eefb89a9041cb4af4d",
+    "name": null,
     "rank": 20,
-    "accountValue": 78507985.266232,
-    "monthPnl": 6667678.267003,
-    "monthRoi": 0.0928124968,
-    "allTimePnl": 35520523.526232
+    "accountValue": 70364127.62999,
+    "monthPnl": 9233921.724831,
+    "monthRoi": 0.1510533391,
+    "allTimePnl": 38961544.80999
    }
   ],
   "snapshots": {
@@ -275,16 +275,7 @@
      "lev": 3
     }
    },
-   "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca": {
-    "BTC": {
-     "size": 1479.59476,
-     "entry": 42926.3,
-     "value": 69857586.99864,
-     "lev": 20
-    }
-   },
    "0xfec495e7432264678175bea68c4d7678944f6635": {},
-   "0x024294c53a69c1e6b39810b3fac87385752fffa1": {},
    "0xb695651daa495f59dd2725c6fe98322d8b51a92d": {
     "BTC": {
      "size": -33.05289,
@@ -311,7 +302,6 @@
      "lev": 10
     }
    },
-   "0x6910c590d8503a1f3ef5ea9b64a5d7c7f3b5feda": {},
    "0x7aa14144f5811aab1ba4a07f014a592f8c9d864c": {},
    "0x082e843a431aef031264dc232693dd710aedca88": {
     "HYPE": {
@@ -320,12 +310,15 @@
      "value": 96086850.24516,
      "lev": 5
     }
-   }
+   },
+   "0xe867fbdad3291530e41530301ecb77693850c78e": {},
+   "0x4e14fc11f58b64740e66e4b1aa188a4b007c0eab": {},
+   "0xf8e3128c778a828f079049eefb89a9041cb4af4d": {}
   },
-  "refreshedAt": 1798130945746
+  "refreshedAt": 1798233588045
  },
  "congress": {
-  "lastRun": 1798215036339,
+  "lastRun": 1798233595394,
   "seen": [
    "20034201",
    "20033751",
@@ -866,7 +859,7 @@
   ]
  },
  "sec": {
-  "lastRun": 1798215036516,
+  "lastRun": 1798233595516,
   "seen": [
    "0001493152-26-056792",
    "0000950103-26-019244",
